@@ -9,3 +9,8 @@ Sprint 1 Review :
 * The game decided to be released in 2D form.
 * Also, the category will be bullet hell.
 * Lastly, the first tickets were created for starting the project.
+
+Initial Workload :
+![Mechanics Tickets](https://github.com/KodMachine/BladeSurvival/blob/main/BladeSurvivor/ScreenShots/mechanics.png)
+![UI Tickets](https://github.com/KodMachine/BladeSurvival/blob/main/BladeSurvivor/ScreenShots/ui.png)
+![Shared and Research Tickets](https://github.com/KodMachine/BladeSurvival/blob/main/BladeSurvivor/ScreenShots/shared.png)
