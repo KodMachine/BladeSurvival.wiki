@@ -2,7 +2,7 @@
 
 Team Members 
 * Yazgı Kavukçu - Developer
-* Tuğçe - Designer
+* Tuğçe Cengiz  - Designer
 
 Sprint 1 Review : 
 * It has been decided to use Trello as the project management process. The roles of our members are also chosen.
